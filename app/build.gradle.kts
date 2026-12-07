@@ -13,8 +13,8 @@ android {
         applicationId = "app.xijian.still"
         minSdk = 26
         targetSdk = 35
-        versionCode = (project.findProperty("xijianVersionCode") as String?)?.toIntOrNull() ?: 2
-        versionName = (project.findProperty("xijianVersionName") as String?) ?: "1.0.1"
+        versionCode = (project.findProperty("xijianVersionCode") as String?)?.toIntOrNull() ?: 3
+        versionName = (project.findProperty("xijianVersionName") as String?) ?: "1.0.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Narrow update channel only — no other networking features.
         val updateManifestUrl =

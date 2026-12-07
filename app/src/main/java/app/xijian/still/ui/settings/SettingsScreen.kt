@@ -278,7 +278,7 @@ fun SettingsScreen(
                             is UpdateCheckResult.UpToDate -> {
                                 notice = BackupNotice(
                                     title = "已是最新",
-                                    body = "当前版本 ${result.currentVersionName}（${result.currentVersionCode}）。",
+                                    body = "当前版本 ${result.currentVersionName}。",
                                 )
                             }
                             is UpdateCheckResult.Available -> {
@@ -357,8 +357,8 @@ fun SettingsScreen(
 
     pendingUpdate?.let { manifest ->
         val body = buildString {
-            append("发现新版本 ${manifest.versionName}（${manifest.versionCode}）。")
-            append("\n当前 ${BuildConfig.VERSION_NAME}（${BuildConfig.VERSION_CODE}）。")
+            append("发现新版本 ${manifest.versionName}。")
+            append("\n当前 ${BuildConfig.VERSION_NAME}。")
             if (!manifest.changelog.isNullOrBlank()) {
                 append("\n\n")
                 append(manifest.changelog)
