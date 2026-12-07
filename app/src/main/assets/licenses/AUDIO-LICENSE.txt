@@ -1,0 +1,71 @@
+息间环境声来自维基共享资源上的实地录音，仅在打包时下载，应用运行时完全离线。
+为了循环播放，部分条目被裁成约 1.5–3 分钟，并在首尾做了轻微交叉淡化，没有用合成去改写录音。
+许可均为 CC0、公有领域、CC BY 或 CC BY-SA。CC BY / CC BY-SA 条目请保留署名；CC BY-SA 的衍生循环与原许可相同。
+
+目录：
+
+【雨声】
+  · 窗上细雨 — 82 秒，cori，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
+  · 远雷阵雨 — 180 秒，stephan，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg
+  · 帐篷雨声 — 180 秒，luc de bruijn，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Regen_in_de_tent_-_SoundCloud_-_luc_de_bruijn.ogg
+  · 夏雨雷声 — 180 秒，Huhu Uet，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Uetersen_Regen_und_Gewitter_01.ogg
+【咖啡馆】
+  · 店里低语 — 180 秒，Marble Toast，CC0 1.0
+    来源：https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg
+【林间】
+  · 林间风鸟 — 123 秒，nille，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:20090610_0_ambience.ogg
+  · 混交林鸟鸣 — 180 秒，De Auditieve Dienst，CC BY-SA 3.0 nl
+    来源：https://commons.wikimedia.org/wiki/File:Birds_in_mixed_forest.wav
+  · 林中午后 — 53 秒，dobroide，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Dobroide_-_20060824.forest03_(cc-by)_(freesound).wav
+【溪流】
+  · 近处溪流 — 69 秒，jackthemurray，CC0 1.0
+    来源：https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav
+【海浪】
+  · 热带海滩 — 180 秒，Jarrod Stanley，CC0 1.0
+    来源：https://commons.wikimedia.org/wiki/File:Ocean_Waves_on_a_Tropical_Beach.ogg
+【壁炉】
+  · 营火 — 60 秒，Glaneur de sons，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg
+【风声】
+  · 松林劲风 — 60 秒，W.carter，CC BY-SA 4.0
+    来源：https://commons.wikimedia.org/wiki/File:Wind_in_Swedish_pine_forest_at_25_mps.ogg
+【风扇】
+  · 户外空调 — 30 秒，Ranch9613，CC0 1.0
+    来源：https://commons.wikimedia.org/wiki/File:Resident_air-conditioned_out_door_unit.ogg
+【夜虫】
+  · 虫鸣合唱 — 180 秒，Serg Childed，CC BY-SA 4.0
+    来源：https://commons.wikimedia.org/wiki/File:Crickets_choir.ogg
+【列车与车流】
+  · 列车行程 — 180 秒，stephan，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:Complete_train_ride_4_minutes.ogg
+  · 车厢里 — 149 秒，Jidanni，CC0 1.0
+    来源：https://commons.wikimedia.org/wiki/File:Taiwan_railways_EP727_train_cars_sounds.ogg
+  · 周日街声 — 180 秒，cori，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg
+【图书馆】
+  · 阅览室 — 180 秒，el_mar，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:20121112_TU_Delft_Library,_quiet_study_room_-_general_ambience_-_SoundCloud_-_el_mar.ogg
+【瀑布】
+  · 谷中瀑布 — 180 秒，Tristessa de St Ange，CC BY-SA 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Waterfall_Gully,_South_Australia.ogg
+  · 帕查瀑布 — 86 秒，Yupanasimi，CC BY-SA 4.0
+    来源：https://commons.wikimedia.org/wiki/File:Catarata_Pacchacc.flac
+【鸟鸣】
+  · 林雨鸟鸣 — 75 秒，Robert EA Harvey，CC BY-SA 4.0
+    来源：https://commons.wikimedia.org/wiki/File:Bourne_woods_Birdsong_and_rain_2020-06-17_0742.mp3
+【雨声】
+  · 林间大雨 — 180 秒，Sage Ross，CC BY-SA 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Heavy_rain_in_Glenshaw,_PA.ogg
+【列车与车流】
+  · 午后街声 — 180 秒，cori，Public domain
+    来源：https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise3.ogg
+【雨声】
+  · 城里远雷 — 122 秒，Matucha，CC BY 3.0
+    来源：https://commons.wikimedia.org/wiki/File:Distant_storm_in_the_city_(5).flac
+结束提示铃由息间原作，以 CC0 1.0 献给公共领域。应用开始专注时不再播放提示音。

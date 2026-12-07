@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.idea/
+.DS_Store
+local.properties
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+app/build/
+build/
+.cxx/
+*.log
+
+# secrets / local signing (never publish)
+**/xijian-debug.keystore
+**/*.keystore
+**/*.jks
+local.properties

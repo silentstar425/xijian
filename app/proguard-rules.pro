@@ -1,0 +1,2 @@
+-keep class app.xijian.still.** { *; }
+-dontwarn app.xijian.still.**
